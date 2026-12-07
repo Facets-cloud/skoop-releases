@@ -1,6 +1,6 @@
 ---
 name: skoop
-description: Architect and ship a real app on real cloud infrastructure with the `skoop` CLI. Use whenever the user wants to build, deploy, scale, inspect or tear down an app — including any directory that holds a .skoop/app.json.
+description: Architect and ship a real app on real cloud infrastructure with the `skoop` CLI. Use whenever the user wants to build, deploy, scale, inspect or tear down an app, including any directory that holds a .skoop/app.json.
 ---
 
 # Skoop CLI skill loader
