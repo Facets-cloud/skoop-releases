@@ -31,11 +31,11 @@ The [Skoop documentation](https://skoop.facets.cloud/docs) has the setup guide a
 After the plugin is available in Claude's directory, install it from Claude Code's `/plugin` Discover screen. To try this draft locally, start Claude Code with the plugin directory:
 
 ```sh
-claude --plugin-dir /path/to/skoop-plugin-draft
+claude --plugin-dir ./plugin
 ```
 
 The plugin only supplies instructions. It does not install or run the Skoop CLI for you.
-No `claude plugin install` command is listed because this package targets Anthropic's directory submission flow and no Claude Code plugin marketplace exists for it.
+Facets team members can also install it from the Facets marketplace: `/plugin marketplace add Facets-cloud/claude-plugin` then `/plugin install skoop@facets-marketplace`.
 
 ## Skill source
 
