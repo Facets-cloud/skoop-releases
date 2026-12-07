@@ -52,4 +52,4 @@ codex plugin add skoop@facets-marketplace
 
 ## Skill source
 
-The plugin contains a small loader at `skills/skoop/SKILL.md`. It asks the CLI to install its current skill pack for Claude Code, then reads the installed `skoop/SKILL.md` from the directory reported by the CLI. The full skill and its companion files stay with the CLI, so this plugin does not carry a stale copy.
+When the skill is invoked, its loader at `skills/skoop/SKILL.md` runs `skoop skills install` for the active host. It uses the `claude` target in Claude Code and the `agents` target in Codex. If the CLI reports a conflict, the loader stops and reports it before reading the installed skill. The CLI supplies the full skill and its companion files.
