@@ -1,10 +1,10 @@
-# Skoop for Claude Code
+# Skoop for Claude Code and Codex
 
-Skoop helps Claude Code build and deploy apps on real cloud infrastructure. This plugin packages the Skoop agent skill. Claude uses it when you ask to build, deploy, inspect, or manage an app with Skoop.
+The Skoop plugin gives Claude Code and Codex access to the Skoop CLI skill for building, deploying, inspecting, and managing apps on cloud infrastructure.
 
 ## What you need
 
-- Claude Code
+- Claude Code or Codex
 - The `skoop` CLI installed and logged in
 - A Skoop account with an active trial or plan
 
@@ -28,15 +28,28 @@ The [Skoop documentation](https://skoop.facets.cloud/docs) has the setup guide a
 
 ## Install this plugin
 
-After the plugin is available in Claude's directory, install it from Claude Code's `/plugin` Discover screen. To try this draft locally, start Claude Code with the plugin directory:
+After the plugin is available in Claude's directory, install it from Claude Code's `/plugin` Discover screen. To load a local checkout in Claude Code, run this from the repository root:
 
 ```sh
 claude --plugin-dir ./plugin
 ```
 
-The plugin only supplies instructions. It does not install or run the Skoop CLI for you.
-Facets team members can also install it from the Facets marketplace: `/plugin marketplace add Facets-cloud/claude-plugin` then `/plugin install skoop@facets-marketplace`.
+Install the Skoop CLI separately before using the plugin. With access to the
+Facets marketplace, you can install the plugin in Claude Code using:
+
+```text
+/plugin marketplace add Facets-cloud/claude-plugin
+/plugin install skoop@facets-marketplace
+```
+
+In Codex, configure GitHub authentication for Git over HTTPS if the marketplace
+repository is private, then run:
+
+```sh
+codex plugin marketplace add Facets-cloud/claude-plugin
+codex plugin add skoop@facets-marketplace
+```
 
 ## Skill source
 
-The plugin contains a small loader at `skills/skoop/SKILL.md`. It asks the CLI to install its current skill pack for Claude Code, then reads the installed `skoop/SKILL.md` from the directory reported by the CLI. The full skill and its companion files stay with the CLI, so this plugin does not carry a stale copy.
+When the skill is invoked, its loader at `skills/skoop/SKILL.md` runs `skoop skills install` for the active host. It uses the `claude` target in Claude Code and the `agents` target in Codex. If the CLI reports a conflict, the loader stops and reports it before reading the installed skill. The CLI supplies the full skill and its companion files.
