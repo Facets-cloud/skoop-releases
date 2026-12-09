@@ -1,11 +1,29 @@
 {
   "name": "facets-skoop",
+  "displayName": "Skoop",
   "description": "Build and deploy apps on real cloud infrastructure with the Skoop CLI.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": {
-    "name": "Facets"
+    "name": "Facets",
+    "url": "https://skoop.facets.cloud",
+    "email": "support@facets.cloud"
   },
   "homepage": "https://skoop.facets.cloud",
+  "documentationUrl": "https://skoop.facets.cloud/docs",
+  "supportUrl": "mailto:support@facets.cloud",
+  "privacyPolicyUrl": "https://skoop.facets.cloud/privacy",
+  "termsOfServiceUrl": "https://skoop.facets.cloud/terms",
+  "repository": "https://github.com/Facets-cloud/skoop-releases",
   "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "skoop",
+    "deploy",
+    "hosting",
+    "cloud",
+    "serverless",
+    "cli",
+    "full-stack",
+    "database"
+  ],
   "icon": "./.claude-plugin/icon.png"
 }

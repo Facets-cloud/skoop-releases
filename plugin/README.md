@@ -22,6 +22,15 @@ skoop login
 
 The [Skoop documentation](https://skoop.facets.cloud/docs) has the setup guide and CLI reference.
 
+## Data and privacy
+
+This plugin runs the `skoop` CLI you installed. The CLI sends your app's code,
+configuration and the secrets you set to the Skoop API (skoop.facets.cloud),
+which builds and hosts the app on Google Cloud that Facets operates. Your
+account keeps your name and email from your sign-in provider. See the
+[Privacy Policy](https://skoop.facets.cloud/privacy) and
+[Terms](https://skoop.facets.cloud/terms). Support: support@facets.cloud.
+
 ## Install this plugin
 
 After the plugin is available in Claude's directory, install it from Claude Code's `/plugin` Discover screen. To load a local checkout in Claude Code, run this from the repository root:
