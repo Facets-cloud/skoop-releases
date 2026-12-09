@@ -12,11 +12,7 @@ Skoop is in beta. The plan starts with a 7-day free trial and requires a card. C
 
 ## Install the Skoop CLI
 
-On macOS or Linux, run the install command shown on the [Skoop setup page](https://skoop.facets.cloud/docs):
-
-```sh
-curl -fsSL "https://skoop.facets.cloud/install.sh?src=docs-setup" | sh
-```
+Install the CLI with the command shown on the [Skoop setup page](https://skoop.facets.cloud/docs) for your system.
 
 Then create an account or sign in at [skoop.facets.cloud](https://skoop.facets.cloud), start the trial or plan, and authenticate in a terminal:
 
@@ -25,6 +21,15 @@ skoop login
 ```
 
 The [Skoop documentation](https://skoop.facets.cloud/docs) has the setup guide and CLI reference.
+
+## Data and privacy
+
+This plugin runs the `skoop` CLI you installed. The CLI sends your app's code,
+configuration and the secrets you set to the Skoop API (skoop.facets.cloud),
+which builds and hosts the app on Google Cloud that Facets operates. Your
+account keeps your name and email from your sign-in provider. See the
+[Privacy Policy](https://skoop.facets.cloud/privacy) and
+[Terms](https://skoop.facets.cloud/terms). Support: support@facets.cloud.
 
 ## Install this plugin
 
@@ -39,7 +44,7 @@ Facets marketplace, you can install the plugin in Claude Code using:
 
 ```text
 /plugin marketplace add Facets-cloud/claude-plugin
-/plugin install skoop@facets-marketplace
+/plugin install facets-skoop@facets-marketplace
 ```
 
 In Codex, configure GitHub authentication for Git over HTTPS if the marketplace
@@ -47,7 +52,7 @@ repository is private, then run:
 
 ```sh
 codex plugin marketplace add Facets-cloud/claude-plugin
-codex plugin add skoop@facets-marketplace
+codex plugin add facets-skoop@facets-marketplace
 ```
 
 ## Skill source

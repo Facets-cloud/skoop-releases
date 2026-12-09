@@ -1,6 +1,6 @@
 {
-  "name": "skoop",
-  "version": "0.1.1",
+  "name": "facets-skoop",
+  "version": "0.1.3",
   "description": "Build and deploy apps on real cloud infrastructure with the Skoop CLI.",
   "skills": "./skills/"
 }
