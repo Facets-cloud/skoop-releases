@@ -1,11 +1,11 @@
 {
-  "name": "skoop",
+  "name": "facets-skoop",
   "description": "Build and deploy apps on real cloud infrastructure with the Skoop CLI.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "Facets"
   },
   "homepage": "https://skoop.facets.cloud",
   "license": "LicenseRef-Proprietary",
-  "icon": "./assets/icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }
