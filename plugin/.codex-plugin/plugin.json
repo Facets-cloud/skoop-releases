@@ -1,6 +1,29 @@
 {
   "name": "facets-skoop",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Build and deploy apps on real cloud infrastructure with the Skoop CLI.",
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "repository": "https://github.com/Facets-cloud/skoop-releases",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "Facets Skoop",
+    "shortDescription": "Deploy apps with the Skoop CLI",
+    "longDescription": "Build, deploy and manage apps on real cloud infrastructure with the Skoop CLI. Needs the skoop CLI installed and signed in to a paid Skoop account. On first use the skill runs `skoop skills install`, which writes Skoop's skill into ~/.agents/skills; `skoop skills remove` deletes it.",
+    "developerName": "Facets",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "logo": "./.claude-plugin/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png",
+    "websiteURL": "https://skoop.facets.cloud",
+    "privacyPolicyURL": "https://skoop.facets.cloud/privacy",
+    "termsOfServiceURL": "https://skoop.facets.cloud/terms",
+    "supportURL": "https://skoop.facets.cloud/docs",
+    "defaultPrompt": [
+      "Deploy this app with Skoop",
+      "Why is my Skoop app failing?"
+    ]
+  }
 }

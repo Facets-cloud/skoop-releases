@@ -1,7 +1,7 @@
 {
   "name": "facets-skoop",
   "description": "Build and deploy apps on real cloud infrastructure with the Skoop CLI.",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "author": {
     "name": "Facets",
     "url": "https://skoop.facets.cloud",
