@@ -41,15 +41,17 @@ In Claude Code:
 
 ```text
 /plugin marketplace add Facets-cloud/facets-marketplace
-/plugin install facets-skoop@facets
+/plugin install skoop@facets
 ```
 
 In Codex:
 
 ```sh
 codex plugin marketplace add Facets-cloud/facets-marketplace
-codex plugin add facets-skoop@facets
+codex plugin add skoop@facets
 ```
+
+In Claude's plugin directory, the same plugin is listed as `facets-skoop`. Install it from one place only, so Claude doesn't load the skill twice.
 
 To load a local checkout in Claude Code, run this from the repository root:
 
