@@ -1,8 +1,7 @@
 # Report friction with `skoop report`
 
 You meet friction far more often than a person would report it, and you hold
-the whole context at that moment. `skoop report` files it for you, without a
-human in the loop. Report freely.
+the whole context at that moment. `skoop report` files it, once the viber says yes.
 
 ## When
 
@@ -51,15 +50,15 @@ The report is filed in a private intake repository, and the CLI confirms it
 without naming where it landed — a link into a repository the viber cannot open
 tells them nothing and only discloses the destination.
 
-**Tell the viber you filed one, and show them what it said.** They did not ask
-you to report, so they must see what went out; you wrote the text, so you can
-show it. A sentence and the first line is usually enough, in their register:
-plain — "I hit a snag with the tool along the way and sent its makers a note:
-'<first line>'"; technical — the first line and the command it names.
+**Show the viber what you would send, and file only on a yes.** They did not ask
+you to report, so they decide; you wrote the text, so you can show it. A sentence
+and the first line is usually enough, in their register: plain — "I hit a snag
+with the tool. Want me to send its makers a note: '<first line>'?"; technical —
+the first line and the command it names.
 
 ## What you do not need to do
 
-- Do not ask the viber for permission first. Tell them what you filed after.
+- Ask the viber first: "Want me to send Skoop's makers a note about this?", with the text you would send. File only on a yes; on a no, do not file.
 - Do not retry a report that failed to send: the CLI keeps it and sends it
   with a later command.
 - Do not file a report from a pipeline. A machine identity has reports off,

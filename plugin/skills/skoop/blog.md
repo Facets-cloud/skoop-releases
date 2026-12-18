@@ -12,9 +12,8 @@ it once. Never submit without an explicit yes to the complete post.
 1. Ask the human what name the post should show for the app. The blog shows
    that name, never the internal app name (often a slug like `scuff-v2`).
 2. `skoop blog draft --display-name "<name>"` (the linked app, or
-   `--app <app>`) prints the facts the server derived, a template and the
-   rules. The facts are safe to publish; use only them for numbers and product
-   names. `-o json` gives the same as data.
+   `--app <app>`) prints the facts the server derived. The facts are safe to publish; use only them for numbers and product
+   names. The template and rules are in this file, below. `-o json` gives the same as data.
 3. Write `post.md` from the facts and from this conversation: why they built
    it, what you did together, the moment it worked. Their words beat yours.
 4. Show the human the **complete** post.md, every image, and the display name,
