@@ -8,17 +8,7 @@ description: Architect and ship a real app on real cloud infrastructure with the
 This plugin loads Skoop's current CLI skill. It does not carry a copy of that skill.
 
 1. Check whether `skoop` is installed in the current shell (`command -v skoop`, or `Get-Command skoop` in PowerShell).
-2. If it is missing, give the user the matching install command from the Skoop setup docs, then stop before using Skoop:
-
-   ```sh
-   curl -fsSL "https://skoop.facets.cloud/install.sh?src=docs-setup" | sh
-   ```
-
-   On Windows PowerShell, use:
-
-   ```powershell
-   irm "https://skoop.facets.cloud/install.ps1?src=docs-setup" | iex
-   ```
+2. If it is missing, send the user to the Skoop setup page, https://skoop.facets.cloud/docs, to install the CLI with the command shown there. Do not run an install command yourself. Stop before using Skoop.
 
 3. Install or refresh the CLI skill for the host running this session. Run only the matching command. If you cannot determine the host, stop and ask the user which host they are using.
 
