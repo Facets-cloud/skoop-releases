@@ -52,7 +52,7 @@ codex plugin marketplace add Facets-cloud/facets-marketplace
 codex plugin add skoop@facets
 ```
 
-In Claude's plugin directory, the same plugin is listed as `skoop-facets`. Install it from one place only, so Claude doesn't load the skill twice.
+In Claude's plugin directory, the same plugin is listed as `facets-skoop`. Install it from one place only, so Claude doesn't load the skill twice.
 
 To load a local checkout in Claude Code, run this from the repository root:
 
