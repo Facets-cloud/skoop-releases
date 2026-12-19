@@ -12,13 +12,15 @@ Skoop is in beta. The plan starts with a 7-day free trial and requires a card. C
 
 ## Install the Skoop CLI
 
-Install the CLI with the command shown on the [Skoop setup page](https://skoop.facets.cloud/docs) for your system.
+Follow the [plugin-mode CLI setup in the Skoop Quickstart](https://skoop.facets.cloud/docs#install-for-the-skoop-plugin).
 
 Then create an account or sign in at [skoop.facets.cloud](https://skoop.facets.cloud), start the trial or plan, and authenticate in a terminal:
 
 ```sh
 skoop login
 ```
+
+In plugin mode, `skoop login` only signs you in. Run `skoop update --check` to see whether a binary update is available, and `skoop update` to install it manually. The plugin provides the skill.
 
 The [Skoop documentation](https://skoop.facets.cloud/docs) has the setup guide and CLI reference.
 
@@ -27,34 +29,39 @@ The [Skoop documentation](https://skoop.facets.cloud/docs) has the setup guide a
 This plugin runs the `skoop` CLI you installed. The CLI sends your app's code,
 configuration and the secrets you set to the Skoop API (skoop.facets.cloud),
 which builds and hosts the app on Google Cloud that Facets operates. Your
-account keeps your name and email from your sign-in provider. See the
+account keeps your name and email from your sign-in provider. On your
+machine, the CLI writes `~/.skoop/` (your sign-in token in `config.json`, a
+command history in `history.jsonl`, and the saved plugin mode), and links an app
+folder with `.skoop/app.json`. In plugin mode, the CLI writes no skill files. See the
 [Privacy Policy](https://skoop.facets.cloud/privacy) and
 [Terms](https://skoop.facets.cloud/terms). Support: support@facets.cloud.
 
 ## Install this plugin
 
-After the plugin is available in Claude's directory, install it from Claude Code's `/plugin` Discover screen. To load a local checkout in Claude Code, run this from the repository root:
+In Claude Code:
+
+```text
+/plugin marketplace add Facets-cloud/facets-marketplace
+/plugin install skoop@facets
+```
+
+In Codex:
+
+```sh
+codex plugin marketplace add Facets-cloud/facets-marketplace
+codex plugin add skoop@facets
+```
+
+In Claude's plugin directory, the same plugin is listed as `skoop-facets`. Install it from one place only, so Claude doesn't load the skill twice.
+
+To load a local checkout in Claude Code, run this from the repository root:
 
 ```sh
 claude --plugin-dir ./plugin
 ```
 
-Install the Skoop CLI separately before using the plugin. With access to the
-Facets marketplace, you can install the plugin in Claude Code using:
-
-```text
-/plugin marketplace add Facets-cloud/claude-plugin
-/plugin install facets-skoop@facets-marketplace
-```
-
-In Codex, configure GitHub authentication for Git over HTTPS if the marketplace
-repository is private, then run:
-
-```sh
-codex plugin marketplace add Facets-cloud/claude-plugin
-codex plugin add facets-skoop@facets-marketplace
-```
+Before using the plugin, follow the [plugin-mode CLI setup](#install-the-skoop-cli) above.
 
 ## Skill source
 
-When the skill is invoked, its loader at `skills/skoop/SKILL.md` runs `skoop skills install` for the active host. It uses the `claude` target in Claude Code and the `agents` target in Codex. If the CLI reports a conflict, the loader stops and reports it before reading the installed skill. The CLI supplies the full skill and its companion files.
+The plugin ships the full Skoop skill as static files in `skills/skoop/`: `SKILL.md`, `conventions.md`, `report.md`, `blog.md` and `reference.md`. It does not download or install anything, and it reads nothing from outside the plugin folder. The only program it runs is the `skoop` CLI you installed.
