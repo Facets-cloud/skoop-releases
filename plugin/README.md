@@ -12,11 +12,7 @@ Skoop is in beta. The plan starts with a 7-day free trial and requires a card. C
 
 ## Install the Skoop CLI
 
-Install the CLI in plugin mode:
-
-```sh
-curl -fsSL https://skoop.facets.cloud/install.sh | sh -s -- --plugin
-```
+Follow the [plugin-mode CLI setup in the Skoop Quickstart](https://skoop.facets.cloud/docs#install-for-the-skoop-plugin).
 
 Then create an account or sign in at [skoop.facets.cloud](https://skoop.facets.cloud), start the trial or plan, and authenticate in a terminal:
 
