@@ -12,13 +12,19 @@ Skoop is in beta. The plan starts with a 7-day free trial and requires a card. C
 
 ## Install the Skoop CLI
 
-Install the CLI with the command shown on the [Skoop setup page](https://skoop.facets.cloud/docs) for your system.
+Install the CLI in plugin mode:
+
+```sh
+curl -fsSL https://skoop.facets.cloud/install.sh | sh -s -- --plugin
+```
 
 Then create an account or sign in at [skoop.facets.cloud](https://skoop.facets.cloud), start the trial or plan, and authenticate in a terminal:
 
 ```sh
 skoop login
 ```
+
+In plugin mode, `skoop login` only signs you in. Run `skoop update --check` to see whether a binary update is available, and `skoop update` to install it manually. The plugin provides the skill.
 
 The [Skoop documentation](https://skoop.facets.cloud/docs) has the setup guide and CLI reference.
 
@@ -29,9 +35,8 @@ configuration and the secrets you set to the Skoop API (skoop.facets.cloud),
 which builds and hosts the app on Google Cloud that Facets operates. Your
 account keeps your name and email from your sign-in provider. On your
 machine, the CLI writes `~/.skoop/` (your sign-in token in `config.json`, a
-command history in `history.jsonl`, and a skill-install record), links an app
-folder with `.skoop/app.json`, and copies the Skoop skill into the agent folders
-(`~/.claude/skills`, `~/.agents/skills`) when you run `skoop login` or `skoop update`. See the
+command history in `history.jsonl`, and the saved plugin mode), and links an app
+folder with `.skoop/app.json`. In plugin mode, the CLI writes no skill files. See the
 [Privacy Policy](https://skoop.facets.cloud/privacy) and
 [Terms](https://skoop.facets.cloud/terms). Support: support@facets.cloud.
 
@@ -59,7 +64,7 @@ To load a local checkout in Claude Code, run this from the repository root:
 claude --plugin-dir ./plugin
 ```
 
-Install the Skoop CLI separately before using the plugin.
+Before using the plugin, follow the [plugin-mode CLI setup](#install-the-skoop-cli) above.
 
 ## Skill source
 

@@ -34,8 +34,10 @@ stop and run the discovery command instead. A fact you looked up beats a fact yo
 
 ## 0 · Hard rules
 
+This skill was written for Skoop CLI v0.13.0. Run `skoop --version` at the start of a Skoop session. If it reports a different version, tell the user which version is installed and which version the skill expects.
+
 **ALWAYS**
-- [ ] `-o json` on every command; branch on the exit code (§7); read `hint` on every failure — it is a fact about what went wrong, with `allowed` / `did_you_mean` when a value is wrong; you choose the repair
+- [ ] `-o json` on operational commands; branch on the exit code (§7); read `hint` on every failure — it is a fact about what went wrong, with `allowed` / `did_you_mean` when a value is wrong; you choose the repair
 - [ ] discover before you author: before you use a **command** you are unsure of, `--help` it; before you use a **kind**, read its `resource-type-schema` (schema **and readme and outputs**) as facts — what the kind needs, its companions, its outputs; this skill decides what you do with them
 - [ ] plan before you build: read the parts list with no app, show the viber a table and a blueprint, and ask "Shall I build it?" (§4.1)
 - [ ] add EVERY part with `apply resource` BEFORE you write any code, so Skoop's page draws them while you work (§5); `apply` changes nothing real — the app is online only after a yes to "Want to put it online?" and a `releases create` (§5.5)

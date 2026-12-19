@@ -453,7 +453,7 @@ skoop link <app> [flags]
 
 ## skoop login
 
-Authenticate this machine and install the agent skill pack.
+Authenticate this machine in plugin mode.
 
 ```text
 skoop login [flags]
@@ -571,21 +571,6 @@ skoop report [flags]
   -m, --message string   the report; stdin is read when this is empty
 ```
 
-## skoop skills install
-
-Install or refresh the skill pack in every agent host on this machine.
-
-```text
-skoop skills install [flags]
-```
-
-Aliases: `update`, `add`.
-
-```text
-      --agent stringArray   install only into this host (repeatable): agents, antigravity, claude
-      --force               overwrite files that were changed locally
-```
-
 ## skoop skills remove
 
 Remove the skill pack from every agent host on this machine.
@@ -598,6 +583,14 @@ Aliases: `rm`, `uninstall`.
 
 ```text
       --agent stringArray   remove only from this host (repeatable): agents, antigravity, claude
+```
+
+## skoop skills show
+
+Print the CLI's bundled skill without writing skill files.
+
+```text
+skoop skills show
 ```
 
 ## skoop sync-domains
@@ -646,7 +639,7 @@ skoop unlink
 
 ## skoop update
 
-Upgrade the skoop binary and reinstall the agent skill pack.
+Manually upgrade the skoop binary in plugin mode.
 
 ```text
 skoop update [flags]
